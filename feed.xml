@@ -8,6 +8,13 @@
 <itunes:image href="https://kxs7733.github.io/ai-kopi-podcast/cover.jpg"/><image><url>https://kxs7733.github.io/ai-kopi-podcast/cover.jpg</url><title>AI Kopi Daily</title>
 <link>https://kxs7733.github.io/ai-kopi-podcast/</link></image>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Nvidia Pauses Southeast Asia Servers, Big AI Claims</title>
+<description>Nvidia reportedly told server makers to stop shipping to Singapore, Malaysia, Thailand and Indonesia after new US export license rules. OpenAI-linked papers claim breakthroughs in quantum gravity and matrix multiplication; the gravity paper and the new matrix lower bound still lack expert review. Reuters reports US curbs on distillation and compute are delaying Chinese AI models; 42 state AGs try to block Character.AI chat sale.</description>
+<link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-11-30.html</link><guid isPermaLink="false">ai-kopi-2026-11-30</guid>
+<pubDate>Mon, 30 Nov 2026 08:00:00 +0800</pubDate>
+<enclosure url="https://kxs7733.github.io/ai-kopi-podcast/audio/2026-11-30.mp3" length="2400545" type="audio/mpeg"/>
+<itunes:duration>300</itunes:duration><itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit></item>
 <item><title>AI Kopi Daily: Humans Keep the Say</title>
 <description>Anthropic CEO Dario Amodei says AI should not make society&#x27;s big decisions and must be governed through democratic processes. SpaceX won US FCC approval for orbital AI data centres of up to one million satellites. Some heavy ChatGPT users may hit limits sooner as OpenAI moves Chat and Work onto one shared meter.</description>
 <link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-11-27.html</link><guid isPermaLink="false">ai-kopi-2026-11-27</guid>
