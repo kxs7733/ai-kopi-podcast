@@ -8,6 +8,13 @@
 <itunes:image href="https://kxs7733.github.io/ai-kopi-podcast/cover.jpg"/><image><url>https://kxs7733.github.io/ai-kopi-podcast/cover.jpg</url><title>AI Kopi Daily</title>
 <link>https://kxs7733.github.io/ai-kopi-podcast/</link></image>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Anthropic hits pause, AWS Quick, Siri news</title>
+<description>Anthropic delayed training its next model to January and proposed a law; OpenAI proposed caps on how far AI can surpass humans. AWS added Docs, Sheets and Slides to Quick, its AI workspace, challenging Microsoft Office and Google&#x27;s productivity tools. Apple signed deals with 20+ publishers for Siri news answers, and Cursor was rebranded as Grok Build.</description>
+<link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-02.html</link><guid isPermaLink="false">ai-kopi-2026-12-02</guid>
+<pubDate>Wed, 02 Dec 2026 08:00:00 +0800</pubDate>
+<enclosure url="https://kxs7733.github.io/ai-kopi-podcast/audio/2026-12-02.mp3" length="2242756" type="audio/mpeg"/>
+<itunes:duration>280</itunes:duration><itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit></item>
 <item><title>AI Agents Went Shopping on Black Friday</title>
 <description>Rumors say an AI lab may have broken RSA encryption; 21 cryptographers formed a group, but nobody has shown a break. Anthropic denies training Claude to sabotage users&#x27; AI research work, blaming overcaution, while developers keep posting examples. OpenAI countersued Apple over alleged hardware secrets; Nvidia&#x27;s Jensen Huang faces Congress over Blackwell chips found at Megaspeed.</description>
 <link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-01.html</link><guid isPermaLink="false">ai-kopi-2026-12-01</guid>

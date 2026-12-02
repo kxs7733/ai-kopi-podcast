@@ -1,5 +1,185 @@
 [
  {
+  "date": "2026-12-02",
+  "title": "Anthropic hits pause, AWS Quick, Siri news",
+  "pretty": "Wed 2 Dec 2026",
+  "minutes": "5 min",
+  "seconds": 280,
+  "bytes": 2242756,
+  "points": [
+   "Anthropic delayed training its next model to January and proposed a law; OpenAI proposed caps on how far AI can surpass humans.",
+   "AWS added Docs, Sheets and Slides to Quick, its AI workspace, challenging Microsoft Office and Google's productivity tools.",
+   "Apple signed deals with 20+ publishers for Siri news answers, and Cursor was rebranded as Grok Build."
+  ],
+  "rfc822": "Wed, 02 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "Anthropic is delaying its next model, and asking for a law about how fast AI should move."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So a company is tapping its own brakes. Why?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Security and alignment, it says. This is AI Kopi Daily, Wednesday 2 December 2026."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things today. Anthropic moved training of its next model to January and proposed a law, while OpenAI proposed caps on how far AI can surpass humans."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Then AWS added Docs, Sheets and Slides to Quick, its AI workspace, taking on Microsoft Office and Google."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And Apple signed deals with more than 20 publishers for Siri news answers. Also, Cursor is now called Grok Build."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Anthropic's chief executive, Dario Amodei, says training of its next model moves from November to at least January. The reason is better security and alignment."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And the law?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Five principles. One is a 60-90 day wait before a new model can help build the next one. Former US AI czar David Sacks says the draft is so broad it would hit startups."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it's like a chef who must taste the first batch before starting the next one?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Right. Meanwhile OpenAI's Sam Altman and Greg Brockman published an essay urging limits on how far superintelligence can exceed humans. But it sets no first threshold and names no enforcer."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Rules without a referee. What could that mean for us?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "The pace of new models, and the tools we build on them, could end up shaped by rules. Worth watching if your team plans around the next big release."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Two labs, two proposals, nobody enforcing yet. That's the one to remember."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Amazon Web Services added Quick Docs, Sheets and Slides to Quick, its AI workspace. People and AI agents can edit the same files."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So an AI agent can work on the same spreadsheet as you."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Yes. Docs enters preview in December. Sheets and Slides follow in January. AWS pitches them as built for AI from the start, not bolted on."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like a hawker stall designed around the wok, instead of squeezing a wok in later."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Nice way to put it. It challenges Microsoft Office and Google's productivity tools."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And for a company like Shopee?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Teams who live in reports and decks could one day share those files with an AI agent. Worth watching, though only Docs is in preview in December."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Remember this: the document itself is becoming a place where AI works too."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Apple signed agreements with more than 20 news outlets, including AP, CNN and the BBC. Siri can answer current-events questions with recent reporting and link back to stories."
+   },
+   {
+    "speaker": "Raj",
+    "text": "How much is Apple paying?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Terms were not disclosed. Apple says it plans to add more publishers as Siri AI reaches more countries."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it's like a friend who tells you the news, then shows you the paper he read it in."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Something like that. For marketing and content teams, it could matter if more people get answers from an assistant instead of clicking through. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Answers with sources, from named outlets. That's the takeaway."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Try this today. On a Free, Plus or Pro ChatGPT account, chats help train OpenAI models by default."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Can we switch that off?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Yes. Go to Settings, then Data controls, and turn off Improve the model for everyone. It applies only to new conversations, and your chats stay in your history."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Quick tick, lah. Do it before your first meeting."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And before uploading sensitive data, The Neuron suggests asking three things. Who can access the content and keys, how long is it kept, and does it train models."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Cursor is now Grok Build under SpaceX, and from December 7 you tag Build instead of Cursor."
+   },
+   {
+    "speaker": "Raj",
+    "text": "AWS says its Project Code Confidence found 800 bugs across 22 popular open source projects."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Google now lets you keep Search history on while opting out of generative AI training on future activity across Search, Maps and Shopping."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And Nvidia is considering board changes ahead of Jensen Huang's testimony in Washington, per Semafor."
+   },
+   {
+    "speaker": "Mei",
+    "text": "So, Anthropic is pausing its next model and asking for a law."
+   },
+   {
+    "speaker": "Raj",
+    "text": "The labs are talking about brakes, but nobody is enforcing any yet. That's the one to remember."
+   },
+   {
+    "speaker": "Mei",
+    "text": "The full digest with links is in the newsletter. See you tomorrow."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Finish your kopi, and see you then."
+   }
+  ]
+ },
+ {
   "date": "2026-12-01",
   "title": "AI Agents Went Shopping on Black Friday",
   "pretty": "Tue 1 Dec 2026",
