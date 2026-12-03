@@ -1,5 +1,181 @@
 [
  {
+  "date": "2026-12-03",
+  "title": "Amazon's Free Ergo, Cell Predictions, Meta's Charm",
+  "pretty": "Thu 3 Dec 2026",
+  "minutes": "5 min",
+  "seconds": 289,
+  "bytes": 2318205,
+  "points": [
+   "Amazon launched Ergo, a 1.1-trillion-parameter open model beating US rivals on coding benchmarks.",
+   "Google DeepMind released CellGemma, a free model predicting cell drug responses, already aiding a cancer-therapy breakthrough in lab tests.",
+   "Meta began selling its $299 Muse Charm AI gadget, ordered only through its own Muse assistant."
+  ],
+  "rfc822": "Thu, 03 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "Amazon just released Ergo, a free-to-download model with 1.1 trillion parameters, built for coding."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Free to download? Amazon is handing out the recipe now?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Pretty much, lah. This is AI Kopi Daily, Thursday 3 December 2026."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things today. Amazon launched Ergo, an open model beating US rivals on coding benchmarks."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Google DeepMind released CellGemma, a free model that predicts how cells respond to drugs. It is already aiding a cancer-therapy breakthrough in lab tests."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And Meta began selling its $299 Muse Charm gadget, which you can only order through its own Muse assistant."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Start with Ergo. It is Amazon's first open-weight model, meaning anyone can download and run it. It is built for coding and AI agent work."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And parameters are what, exactly?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Think of them as dials the model tunes while learning. Ergo has 1.1 trillion. It tops US open-weight rankings, though on Amazon's own benchmarks."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So the school is marking its own exam."
+   },
+   {
+    "speaker": "Mei",
+    "text": "A bit, yes. On Bedrock it costs $1 per million input tokens and $3 per million output tokens. Tokens are the chunks of words a model reads and writes. A new Trainium3SR chip preview pushes it to 2,200 tokens per second."
+   },
+   {
+    "speaker": "Raj",
+    "text": "For a company like Shopee, that could mean a strong coding model you run yourself instead of only renting one. Worth watching. The one thing to remember: Amazon is now giving away a big coding model."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Next, Google DeepMind's CellGemma. It is a free open model that predicts how human cells will respond to drugs or gene edits before any lab test."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So a trial run on the computer before the real experiment."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Like checking your route app for MRT delays before you leave home. It runs on a single workstation GPU. In a lab trial, its drug picks helped an immune therapy kill thyroid cancer cells that had resisted treatment."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Single workstation GPU. That is not a giant data centre."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Right. For a company like Shopee, the lesson could be that free, specialised models are showing up in fields far from e-commerce. Worth watching how that spreads."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So: predict first, test second, and the tool is free."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Now Meta. It opened sales of the Muse Charm, a palm-sized AI gadget that costs $299."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Okay, where do I buy it?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "You ask Meta's own Muse assistant to buy it for you."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So the shop is the chatbot."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Yes. It has a 2-inch screen, cameras, and a free year of Verizon 5G. Users can skip unlocking a phone to reach Meta's AI agent."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like telling the hawker uncle your order and it just arrives, no menu."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For Shopee, it could mean some shoppers one day buy through an assistant instead of an app. Worth watching, not a done deal."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Remember this: $299, and the assistant is the checkout counter."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Time for Try This. Before you send a difficult email, paste your draft into an AI tool."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Then what?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Ask it to role-play the person receiving it. How will they feel? What questions remain? What might annoy them?"
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like a dress rehearsal before the real show."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Answer those points in your draft first. Then ask for a rewrite in your own voice, and only then send."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Handy for a tough note to a partner team. Try it on one email today."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Nvidia unveiled Nemotron 4, open models for long-running coding agents, with Nemotron 4 Super arriving in early 2027."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Valve cancelled February's Steam Next Fest after a surge of game submissions, which The Verge links to AI-generated games, overwhelmed its review queue."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Startup Tacit unveiled $499 headphones that turn silently mouthed words into text or AI prompts, shipping to US buyers in fall 2027."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And Nvidia's Kyber Galaxy packs 72 Rubin GPUs into a radiation-hardened server, co-designed with SpaceX for orbiting data centers, due to launch in 2027."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Back to where we began. Amazon's Ergo, its first open-weight model, is a big coding model anyone can download and run."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Free to download, your move to use. The full digest with links is in the newsletter."
+   },
+   {
+    "speaker": "Mei",
+    "text": "I'm Mei."
+   },
+   {
+    "speaker": "Raj",
+    "text": "I'm Raj. See you next time."
+   }
+  ]
+ },
+ {
   "date": "2026-12-02",
   "title": "Anthropic hits pause, AWS Quick, Siri news",
   "pretty": "Wed 2 Dec 2026",

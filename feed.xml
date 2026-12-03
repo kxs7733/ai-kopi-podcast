@@ -8,6 +8,13 @@
 <itunes:image href="https://kxs7733.github.io/ai-kopi-podcast/cover.jpg"/><image><url>https://kxs7733.github.io/ai-kopi-podcast/cover.jpg</url><title>AI Kopi Daily</title>
 <link>https://kxs7733.github.io/ai-kopi-podcast/</link></image>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Amazon&#x27;s Free Ergo, Cell Predictions, Meta&#x27;s Charm</title>
+<description>Amazon launched Ergo, a 1.1-trillion-parameter open model beating US rivals on coding benchmarks. Google DeepMind released CellGemma, a free model predicting cell drug responses, already aiding a cancer-therapy breakthrough in lab tests. Meta began selling its $299 Muse Charm AI gadget, ordered only through its own Muse assistant.</description>
+<link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-03.html</link><guid isPermaLink="false">ai-kopi-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 08:00:00 +0800</pubDate>
+<enclosure url="https://kxs7733.github.io/ai-kopi-podcast/audio/2026-12-03.mp3" length="2318205" type="audio/mpeg"/>
+<itunes:duration>289</itunes:duration><itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit></item>
 <item><title>Anthropic hits pause, AWS Quick, Siri news</title>
 <description>Anthropic delayed training its next model to January and proposed a law; OpenAI proposed caps on how far AI can surpass humans. AWS added Docs, Sheets and Slides to Quick, its AI workspace, challenging Microsoft Office and Google&#x27;s productivity tools. Apple signed deals with 20+ publishers for Siri news answers, and Cursor was rebranded as Grok Build.</description>
 <link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-02.html</link><guid isPermaLink="false">ai-kopi-2026-12-02</guid>
