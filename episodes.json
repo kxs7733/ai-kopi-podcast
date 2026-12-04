@@ -1,5 +1,197 @@
 [
  {
+  "date": "2026-12-04",
+  "title": "Dots drops to $20, Gemini gets fast, encryption warning",
+  "pretty": "Fri 4 Dec 2026",
+  "minutes": "5 min",
+  "seconds": 286,
+  "bytes": 2290416,
+  "points": [
+   "Google launched Gemini 4 Live and Live Translate, cutting voice response time to under 0.4 seconds across its apps.",
+   "Eight tech giants urged rapid post-quantum encryption upgrades after AI labs privately flagged new cryptographic weaknesses.",
+   "OpenAI cut its Dots AI agent price from $200 to $20/month and rolled it out to Plus users worldwide."
+  ],
+  "rfc822": "Fri, 04 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "An AI agent that keeps working after you close the app just dropped from $200 a month to $20."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Hold on. From $200 to $20? That's a very big discount."
+   },
+   {
+    "speaker": "Mei",
+    "text": "It is, and it's today's biggest story. This is AI Kopi Daily, Friday 4 December 2026."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things to know today. First, Google launched Gemini 4 Live and Live Translate, cutting voice response time to under 0.4 seconds across its apps."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Second, eight tech giants urged rapid post-quantum encryption upgrades, after AI labs privately flagged new cryptographic weaknesses."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Third, OpenAI cut its Dots AI agent price from $200 to $20 a month, and rolled it out to Plus users worldwide."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Let's start with Dots, OpenAI's background AI agent. That means it keeps working even after you close the app."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like a helper who carries on after you've left the office?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Exactly. It used to be a Pro-only feature at $200 a month. Now it's on the $20 Plus plan, globally."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Anything else new?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Enterprises get free limited-time access. And Dots can now sign into websites and complete purchases via ChatGPT Wallet."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So an agent can do the shopping for you. For a company like Shopee, that could be worth watching. Shoppers might one day send software to buy things."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And marketing teams could wonder how to reach a buyer that isn't a person. It's early, so no one knows yet."
+   },
+   {
+    "speaker": "Raj",
+    "text": "What I'd remember: background agents just got much cheaper to try."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Next, Google. Its new real-time voice model, Gemini 4 Live, starts responding in about 0.39 seconds. That's over three times faster than before."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And the translation side?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Live Translate starts translating speech in under 2 seconds, across 70+ languages."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Where do people get it?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Across Google apps and its smart glasses, rolling out from December 10."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it's like a hawker uncle who answers before you finish ordering."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Ha, nice. For a team serving customers in many languages, this could change how chat and voice support feel. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Remember this: voice AI is now fast enough to feel like a real conversation."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Now a more serious one. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly urged a faster move to quantum-resistant encryption."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Why now?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "The NSA said AI labs had privately disclosed discoveries affecting some current cryptographic systems. Officials say there's no immediate widespread threat."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So where's the worry?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "They warn adversaries may be storing encrypted data now to crack later."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like someone photocopying your locked diary today, hoping to find the key next year."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Good picture. For any company holding customer data, it could be worth asking how long that data must stay secret."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Locked today may not mean locked tomorrow. That's the one to remember."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Now, try this. A step-by-step guide shows how to build a hiring kit with AI."
+   },
+   {
+    "speaker": "Raj",
+    "text": "How does it work?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Take a new hire's 90-day and first-year goals and turn them into a scorecard. Then generate a job post and interview questions from that scorecard."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And after the interviews?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Check your interview notes against the scorecard. The same four prompts can be reused for future hires."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Most frustration with AI comes from asking for too much at once, not from picking the wrong model. So try just the scorecard step today."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And if you use AI to check documents, tell it exactly what mistakes to hunt for, and make it prove each flagged issue."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Jeff Dean's new startup Discovery Loop raised $1.2 billion in seed funding, led by Radical Ventures and Khosla Ventures, though it has no product yet."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Nvidia's Jensen Huang admitted after about 11 hours of testimony that some chips had been diverted to China, reversing his earlier claim of no evidence."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Meta will stop recommending realistic AI images, video and audio that lack an AI label, cutting reach for creators who skip labeling."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And incident responders report breach volumes up 30 to 100 percent, blaming AI tools that let attackers run long operations almost unattended."
+   },
+   {
+    "speaker": "Mei",
+    "text": "So, the one-liner: an AI agent that works while you're away now costs $20 a month instead of $200."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Dots at $20, not $200. Remember that one. The full digest with links is in the newsletter."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Have a good Friday, everyone."
+   }
+  ]
+ },
+ {
   "date": "2026-12-03",
   "title": "Amazon's Free Ergo, Cell Predictions, Meta's Charm",
   "pretty": "Thu 3 Dec 2026",
