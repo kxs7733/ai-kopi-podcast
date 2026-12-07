@@ -8,6 +8,13 @@
 <itunes:image href="https://kxs7733.github.io/ai-kopi-podcast/cover.jpg"/><image><url>https://kxs7733.github.io/ai-kopi-podcast/cover.jpg</url><title>AI Kopi Daily</title>
 <link>https://kxs7733.github.io/ai-kopi-podcast/</link></image>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Cognition Triples, OpenAI Stalls</title>
+<description>Cognition raised over $3B at a $78B valuation, tripling its value in about six months as its revenue run rate passed $1.4B. Qwen 4 and MiniMax M4 arrived, while Google released MedGemma 2, an open health model that can run offline on phones. OpenAI reportedly ended November near $50B annualized revenue, about 20% below its own target; Anthropic&#x27;s market value passed Tesla and Meta.</description>
+<link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-07.html</link><guid isPermaLink="false">ai-kopi-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 08:00:00 +0800</pubDate>
+<enclosure url="https://kxs7733.github.io/ai-kopi-podcast/audio/2026-12-07.mp3" length="2465518" type="audio/mpeg"/>
+<itunes:duration>308</itunes:duration><itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit></item>
 <item><title>Dots drops to $20, Gemini gets fast, encryption warning</title>
 <description>Google launched Gemini 4 Live and Live Translate, cutting voice response time to under 0.4 seconds across its apps. Eight tech giants urged rapid post-quantum encryption upgrades after AI labs privately flagged new cryptographic weaknesses. OpenAI cut its Dots AI agent price from $200 to $20/month and rolled it out to Plus users worldwide.</description>
 <link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-04.html</link><guid isPermaLink="false">ai-kopi-2026-12-04</guid>

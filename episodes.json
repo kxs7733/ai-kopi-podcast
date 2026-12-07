@@ -1,5 +1,189 @@
 [
  {
+  "date": "2026-12-07",
+  "title": "Cognition Triples, OpenAI Stalls",
+  "pretty": "Mon 7 Dec 2026",
+  "minutes": "5 min",
+  "seconds": 308,
+  "bytes": 2465518,
+  "points": [
+   "Cognition raised over $3B at a $78B valuation, tripling its value in about six months as its revenue run rate passed $1.4B.",
+   "Qwen 4 and MiniMax M4 arrived, while Google released MedGemma 2, an open health model that can run offline on phones.",
+   "OpenAI reportedly ended November near $50B annualized revenue, about 20% below its own target; Anthropic's market value passed Tesla and Meta."
+  ],
+  "rfc822": "Mon, 07 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "Cognition, an AI coding startup, just tripled its value in about six months. And OpenAI's growth has reportedly stalled."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Same industry, same morning, very different kopi. Let's see what's behind it."
+   },
+   {
+    "speaker": "Mei",
+    "text": "This is AI Kopi Daily, Monday, 7 December 2026."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things in thirty seconds. One. Cognition raised over $3 billion at a $78 billion valuation, as its revenue run rate passed $1.4 billion."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Two. Qwen 4 and MiniMax M4 arrived. Google also released MedGemma 2, an open health model that can run offline on phones."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three. OpenAI reportedly ended November near $50 billion annualized revenue, about 20% below its own target. And Anthropic's market value passed Tesla and Meta."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story one. Cognition, maker of the coding tool Devin, raised more than $3 billion at a $78 billion valuation. Three months ago, that number was $48 billion."
+   },
+   {
+    "speaker": "Raj",
+    "text": "That's a big jump. Is the business keeping up?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "It looks that way. Annualized revenue run rate grew from nearly $900 million in September to over $1.4 billion. It is also expanding into software security."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So think of a hawker stall with a queue that keeps getting longer. Investors are betting the queue keeps growing."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For a company like Shopee, it could mean AI coding tools are becoming a serious part of how software gets built. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "One thing to remember: $78 billion, up from $48 billion in three months. That's the pace."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story two. AI Secret reports OpenAI ended November with about $50 billion in annualized revenue. That is nearly 20% below its internal fourth-quarter outlook, and roughly flat over two months."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Flat? For OpenAI? What happened?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "GPT-6.2 reportedly had a tepid launch. President Greg Brockman told staff that revenue will become the key metric as the company prepares to go public. Worth noting, this comes from one source, AI Secret."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like a marathon runner who set a target pace and fell behind it. Still running fast, but the plan has to change."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Meanwhile, AI Secret reports Anthropic closed at $126 a share on Friday, about $1.7 trillion. That passes Tesla and Meta, and it joins the Nasdaq 100 on December 21."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So one lab's growth stalls while another's market value soars."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For teams that buy AI tools, it could mean vendors focus harder on revenue and pricing. That is a thought, not a fact."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Remember: about $50 billion, roughly flat over two months, and about 20% short of target."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story three. Google released MedGemma 2, an open model for healthcare developers. It includes a small version that runs on phones and laptops without internet."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So can it diagnose me, lah?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "No. Google says it is not a medical device. Its model card says outputs are not meant to directly inform diagnosis or treatment."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So what is it for?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Apps could pull records or cite medical research."
+   },
+   {
+    "speaker": "Raj",
+    "text": "A toolbox for developers, then. Not a doctor."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For a company like Shopee, it could point to AI that runs on the phone itself, even without a connection. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Remember: small, open, works offline, and not for diagnosis."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Try this today. Turn survey comments into a chart with AI. Perfect for any team sitting on survey comments."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Walk me through it. I have a pile of comments and no patience."
+   },
+   {
+    "speaker": "Mei",
+    "text": "First, ask AI to suggest five to seven themes, then have it tag every survey answer with one of them."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Next, count the tags in a spreadsheet with a COUNTIF formula, and chart the results."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Then ask AI for short summaries with quotes. And save your theme list, so you can compare future surveys."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So a manager gets a chart instead of a wall of text. Easy enough to try today."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Rapid fire. DeepSeek says it may withhold a model's weights if its risks match or exceed leading frontier models, while staying committed to open releases."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Salesforce launched ChatGPTforce, letting ChatGPT users work with live Salesforce data."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Google Labs launched Pillowfort, which turns an idea or sketch into a playable 2D or 3D game, but only in some countries."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And from December 29, Chinese firms need licences to sell advanced humanoid robots abroad."
+   },
+   {
+    "speaker": "Mei",
+    "text": "So, back to where we started. Cognition tripled in value in about six months, while OpenAI's growth reportedly stalled."
+   },
+   {
+    "speaker": "Raj",
+    "text": "If you only remember one number today, make it $78 billion."
+   },
+   {
+    "speaker": "Mei",
+    "text": "The full digest with links is in our newsletter."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Thanks for listening. See you tomorrow."
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "title": "Dots drops to $20, Gemini gets fast, encryption warning",
   "pretty": "Fri 4 Dec 2026",
