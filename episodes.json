@@ -1,5 +1,165 @@
 [
  {
+  "date": "2026-12-08",
+  "title": "Crypto flaws, Gemini's record, Anthropic's data",
+  "pretty": "Tue 8 Dec 2026",
+  "minutes": "5 min",
+  "seconds": 295,
+  "bytes": 2359998,
+  "points": [
+   "OpenAI and Anthropic said they found weaknesses in some internet cryptography; reports say the NSA is vetting frontier models and weighing new rules.",
+   "Google says Gemini 4 Neon processed over 100 trillion tokens; Chinese developers are reportedly trying to distill Gemini.",
+   "Anthropic published model progress data after OpenAI proposed shared limits, and Amazon launched its open-weights Ergo model."
+  ],
+  "rfc822": "Tue, 08 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "OpenAI and Anthropic, two rivals, say that while testing unreleased models, they found weaknesses in some internet cryptography."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Cryptography. The stuff that locks up everything online. Okay, I'm awake now."
+   },
+   {
+    "speaker": "Mei",
+    "text": "This is AI Kopi Daily, Tuesday, 8 December 2026."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things to know. One: OpenAI and Anthropic reported cryptography weaknesses, and reports say the NSA is vetting frontier models and weighing new rules."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Two: Google says Gemini 4 Neon processed over 100 trillion tokens. Chinese developers are reportedly trying to distill Gemini."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three: Anthropic published model progress data after OpenAI proposed shared limits. And Amazon launched its open-weights Ergo model."
+   },
+   {
+    "speaker": "Mei",
+    "text": "First story. While testing unreleased models, OpenAI and Anthropic say they found flaws in some internet cryptography. They reported the flaws to the US government. They will upgrade their own systems by mid-2027."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So is the internet about to break?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "They say there is no immediate threat. Separately, Reuters says the NSA is weighing clearances and first access to findings. Reuters could not say how any rules would work."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like a locksmith spotting a weak lock design. He tells the building owner first, before the whole neighbourhood."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For a company like Shopee, it could be worth watching how any new rules shape security upgrades, and how quickly findings reach businesses."
+   },
+   {
+    "speaker": "Raj",
+    "text": "One thing to remember: the labs found the flaws, and they say there is no immediate threat."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Second story. Sundar Pichai said Gemini app usage is at record levels since Gemini 4 Neon launched. Google has processed over 100 trillion tokens on the model."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Tokens being the unit Google counts. Like counting plates at a hawker centre instead of customers."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Yes. TLDR adds that Google AI Ultra subscribers have more than doubled. The sources differ on timing, though. AI Secret says it took about two weeks, while TLDR says the model launched last month."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And Chinese developers are reportedly trying to distill Gemini. Google calls the copying intellectual property theft and is banning accounts."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For teams at Shopee, it could be a sign of how quickly people are adopting these tools, and how valuable the models are to protect."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So remember: over 100 trillion tokens, and Google AI Ultra subscribers more than doubled."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Third story. OpenAI proposed that labs agree on development limits. Anthropic answered by publishing charts of its models' progress, including three unreleased models."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And how would you measure those limits?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "OpenAI's idea relies on perplexity, a score of how well a raw model predicts text. Anthropic's Jared Kaplan says it misses later training stages."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it's like judging a student only by their first exam, and ignoring everything they learn afterwards."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Sam Altman thanked Anthropic. For businesses, it could be worth watching how labs agree on what counts as progress, since that may shape rules for the tools you use."
+   },
+   {
+    "speaker": "Raj",
+    "text": "The one thing to remember: Anthropic showed its data, and the debate is over how to measure progress."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Try this today. Following Anthropic's prompting guide, show the AI an example of the style you want."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So don't describe the tone. Show it. Like handing the tailor a shirt that fits, instead of explaining your size."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Yes. Give it two sample before-and-after rewrites, then paste your real text. The examples show tone and length better than a description does."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Then check the result against your original. The AI may smooth over details."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Worth trying on a message you write every week."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Amazon's Ergo is an open-weights model for knowledge work and coding, with 1.1 trillion parameters, priced at $1 per million input tokens and $3 per million output tokens."
+   },
+   {
+    "speaker": "Raj",
+    "text": "YouTube will demonetize fully AI-generated tracks, excluding them from subscription payouts, though they stay on the platform."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Slashy says readers preferred its Prose writing model to frontier models 94% of the time in a blind test, though it is weaker in long fiction and non-English."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And vibe-coding startup Anything is shutting down. Its editor goes dark December 11."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Back to where we started: two rival labs found cryptography weaknesses while testing unreleased models, and they say there is no immediate threat."
+   },
+   {
+    "speaker": "Raj",
+    "text": "The full digest with links is in the newsletter. Thanks for listening, lah. Enjoy your kopi."
+   },
+   {
+    "speaker": "Mei",
+    "text": "This was AI Kopi Daily. See you tomorrow."
+   }
+  ]
+ },
+ {
   "date": "2026-12-07",
   "title": "Cognition Triples, OpenAI Stalls",
   "pretty": "Mon 7 Dec 2026",

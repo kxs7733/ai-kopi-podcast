@@ -8,6 +8,13 @@
 <itunes:image href="https://kxs7733.github.io/ai-kopi-podcast/cover.jpg"/><image><url>https://kxs7733.github.io/ai-kopi-podcast/cover.jpg</url><title>AI Kopi Daily</title>
 <link>https://kxs7733.github.io/ai-kopi-podcast/</link></image>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Crypto flaws, Gemini&#x27;s record, Anthropic&#x27;s data</title>
+<description>OpenAI and Anthropic said they found weaknesses in some internet cryptography; reports say the NSA is vetting frontier models and weighing new rules. Google says Gemini 4 Neon processed over 100 trillion tokens; Chinese developers are reportedly trying to distill Gemini. Anthropic published model progress data after OpenAI proposed shared limits, and Amazon launched its open-weights Ergo model.</description>
+<link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-08.html</link><guid isPermaLink="false">ai-kopi-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:00 +0800</pubDate>
+<enclosure url="https://kxs7733.github.io/ai-kopi-podcast/audio/2026-12-08.mp3" length="2359998" type="audio/mpeg"/>
+<itunes:duration>295</itunes:duration><itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit></item>
 <item><title>Cognition Triples, OpenAI Stalls</title>
 <description>Cognition raised over $3B at a $78B valuation, tripling its value in about six months as its revenue run rate passed $1.4B. Qwen 4 and MiniMax M4 arrived, while Google released MedGemma 2, an open health model that can run offline on phones. OpenAI reportedly ended November near $50B annualized revenue, about 20% below its own target; Anthropic&#x27;s market value passed Tesla and Meta.</description>
 <link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-07.html</link><guid isPermaLink="false">ai-kopi-2026-12-07</guid>
