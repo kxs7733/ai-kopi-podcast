@@ -1,5 +1,209 @@
 [
  {
+  "date": "2026-12-09",
+  "title": "Portable AI context, DoorDash breach, Meta keychain",
+  "pretty": "Wed 9 Dec 2026",
+  "minutes": "5 min",
+  "seconds": 319,
+  "bytes": 2552681,
+  "points": [
+   "OpenAI, Microsoft, Nvidia and Notion pledged to let users move AI instructions and files between agents; no deadlines or product yet.",
+   "Meta launched Muse Charm, a $299 keychain device that runs only its AI agent.",
+   "DoorDash's breach exposed 273.9 million email addresses, and the company says attackers used AI tools."
+  ],
+  "rfc822": "Wed, 09 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "Big tech just promised that your AI instructions and files could move between agents. But there are no deadlines yet."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So a promise, not a product. Like a friend saying let's catch up soon."
+   },
+   {
+    "speaker": "Mei",
+    "text": "This is AI Kopi Daily, Wednesday 9 December 2026."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things in 30 seconds. One: OpenAI, Microsoft, Nvidia and Notion pledged to let users move AI instructions and files between agents. No deadlines or product yet."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Two: Meta launched Muse Charm, a $299 keychain device that runs only its AI agent."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three: DoorDash's breach exposed 273.9 million email addresses, and the company says attackers used AI tools."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Let's unpack all three."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story one. OpenAI, Microsoft, Nvidia and Notion signed an open letter promising what they call interoperable context. That means instructions, skills, plugins and documents could move between AI agents."
+   },
+   {
+    "speaker": "Raj",
+    "text": "In plain English? Like switching phone brands but keeping your contacts and apps?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Pretty much. But not everything travels. Chat history and personalisation memory are excluded."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Any deadlines? Who's actually signing?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "The letter sets no deadlines. And Anthropic and Google are not signatories."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So the new MRT line is announced, but two big stations aren't on board yet."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For a company like Shopee, it could mean the prompts and documents a team builds are less tied to one AI tool. That could save rework. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Promise first, proof later."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story two. Have I Been Pwned counted 273.9 million unique email addresses in data stolen from DoorDash."
+   },
+   {
+    "speaker": "Raj",
+    "text": "That's a lot of inboxes. How many people were affected?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "DoorDash has not said. The count is of unique email addresses, which is not the same thing. The company says attackers used AI tools to get user details."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And how long were they at it?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "They probed its systems from October 22 to November 25."
+   },
+   {
+    "speaker": "Raj",
+    "text": "That's a long time to be trying every door in the block with a smart master key."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For any company holding customer data, it could be a prompt to ask how quickly we would notice someone probing our systems. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Because DoorDash says the attackers have AI tools too."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story three. Meta launched Muse Charm, a keychain-sized device that costs $299 and runs only its Muse AI agent."
+   },
+   {
+    "speaker": "Raj",
+    "text": "No apps? No home screen?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "None. It includes 12 months of cellular coverage and up to 24 hours of battery."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Up to 24 hours. So still a nightly charge, lah. What's special, then?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Superhuman AI says this makes Meta the first major lab to ship an agent-first device."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like a hawker stall with one dish. You don't browse a menu, you just ask."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For a company like Shopee, it could hint at shoppers someday asking an agent instead of opening an app. That is a thought, not a fact. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Keychain today, habit tomorrow, maybe."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Try this today. After your next meeting, photograph the whiteboard. Then ask an AI chat to list every box and arrow."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Then what? I can't draw."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Ask it for Mermaid code. That is a text format for diagrams."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And then I paste it somewhere?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Yes, into the free Mermaid Live site. It draws the flowchart and you can download it."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And if the plan changes, I just tell the chat what changed. No redrawing the whole thing."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Whiteboard photo in, clean flowchart out."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Rapid fire. Bloomberg Intelligence cut its 2027 to 2030 neocloud spending forecast about 40 percent, from $1.3 trillion to $755 billion, citing financing and permitting."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Harvard researchers say about 45% of OpenAI subscribers still pay after a year, against 30% for Anthropic and about 70% for Netflix and Spotify."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Visa says over 1.2 million people spend at least $200 monthly on AI tools plus business services."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Cohere released Transcribe 2, free to download, with a smaller Nano version for on-device use."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And Tesla and SpaceX ended merger talks after failing to agree on terms. AI Secret reports Tesla shares fell 10.4%."
+   },
+   {
+    "speaker": "Mei",
+    "text": "So, back to where we started. Big tech says your AI instructions and files could travel between agents, but for now it is only a promise."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Worth watching for deadlines, and for whether Anthropic and Google join."
+   },
+   {
+    "speaker": "Mei",
+    "text": "The full digest with links is in the newsletter."
+   },
+   {
+    "speaker": "Raj",
+    "text": "This is AI Kopi Daily. See you tomorrow."
+   }
+  ]
+ },
+ {
   "date": "2026-12-08",
   "title": "Crypto flaws, Gemini's record, Anthropic's data",
   "pretty": "Tue 8 Dec 2026",
