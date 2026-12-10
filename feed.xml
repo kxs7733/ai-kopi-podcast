@@ -8,6 +8,13 @@
 <itunes:image href="https://kxs7733.github.io/ai-kopi-podcast/cover.jpg"/><image><url>https://kxs7733.github.io/ai-kopi-podcast/cover.jpg</url><title>AI Kopi Daily</title>
 <link>https://kxs7733.github.io/ai-kopi-podcast/</link></image>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Microsoft&#x27;s AI brake, Nano Banana 3, NYT v Grok</title>
+<description>Google launched Nano Banana 3, an image model that edits single objects, splits images into layers and makes transparent backgrounds. Microsoft urged Congress to pass AI safety law by mid-2027, including government power to halt risky models. The New York Times sued SpaceX&#x27;s AI unit, alleging Grok was trained on its articles, possibly via OpenAI&#x27;s models.</description>
+<link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-10.html</link><guid isPermaLink="false">ai-kopi-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 08:00:00 +0800</pubDate>
+<enclosure url="https://kxs7733.github.io/ai-kopi-podcast/audio/2026-12-10.mp3" length="2421439" type="audio/mpeg"/>
+<itunes:duration>302</itunes:duration><itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit></item>
 <item><title>Portable AI context, DoorDash breach, Meta keychain</title>
 <description>OpenAI, Microsoft, Nvidia and Notion pledged to let users move AI instructions and files between agents; no deadlines or product yet. Meta launched Muse Charm, a $299 keychain device that runs only its AI agent. DoorDash&#x27;s breach exposed 273.9 million email addresses, and the company says attackers used AI tools.</description>
 <link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-09.html</link><guid isPermaLink="false">ai-kopi-2026-12-09</guid>

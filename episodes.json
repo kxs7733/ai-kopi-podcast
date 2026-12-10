@@ -1,5 +1,189 @@
 [
  {
+  "date": "2026-12-10",
+  "title": "Microsoft's AI brake, Nano Banana 3, NYT v Grok",
+  "pretty": "Thu 10 Dec 2026",
+  "minutes": "5 min",
+  "seconds": 302,
+  "bytes": 2421439,
+  "points": [
+   "Google launched Nano Banana 3, an image model that edits single objects, splits images into layers and makes transparent backgrounds.",
+   "Microsoft urged Congress to pass AI safety law by mid-2027, including government power to halt risky models.",
+   "The New York Times sued SpaceX's AI unit, alleging Grok was trained on its articles, possibly via OpenAI's models."
+  ],
+  "rfc822": "Thu, 10 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "Microsoft is asking Congress for an AI safety law by mid-2027, and it wants the government to be able to halt risky models."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So a brake pedal for AI. Okay, who gets to press it?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "That is the plan. This is AI Kopi Daily, Thursday 10 December 2026."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things in thirty seconds. One: Google launched Nano Banana 3, an image model that edits single objects, splits images into layers and makes transparent backgrounds."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Two: Microsoft urged Congress to pass AI safety law by mid-2027, including government power to halt risky models."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three: the New York Times sued SpaceX's AI unit, alleging Grok was trained on its articles, possibly via OpenAI's models."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story one. Microsoft President Brad Smith warned that AI is \"slipping beyond our control\". He set out a 65-page plan."
+   },
+   {
+    "speaker": "Raj",
+    "text": "That sounds dramatic. What would the plan actually do?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "The government would test top models and halt risky releases. Cloud firms would need to know who is using powerful AI. Smith also floated keeping the most advanced work in national labs."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like a hawker centre. Inspectors check the kitchen before a stall opens, and the landlord knows who is renting each unit."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For a company like Shopee, it could mean more questions about which AI tools and cloud providers we rely on. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Why would cloud firms need to know their customers?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "The digest does not spell that out. It only says they would need to know who uses powerful AI."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So the one thing to remember: Microsoft wants a government brake on risky AI, by mid-2027."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story two. Google launched Nano Banana 3, an image model that focuses on editing."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Editing like a filter on my phone?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "More precise. It can change one object while leaving the rest untouched. It can split a flat picture into editable layers and make backgrounds transparent."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And I hear it handles text too?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Yes. It can recolor or restyle text from a hex code or a font name."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So a flat picture becomes like a sticker sheet, with every sticker separate and movable. Where can I find it?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "It is rolling out across Gemini, Search and the Gemini API. For marketing and product teams, that could mean quicker banner tweaks without redoing the whole image. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "One thing to remember: change one thing, keep the rest."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story three. The New York Times is suing SpaceX's AI unit over Grok."
+   },
+   {
+    "speaker": "Raj",
+    "text": "What is the Times claiming?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "That Grok was trained on millions of its articles. It says Grok reproduced a 2020 story almost word for word. These are the Times' allegations."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And where does OpenAI come in?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "The Times argues Grok learned partly via OpenAI's models. It cites Musk's April testimony that xAI \"partly\" distilled them. The suit asks a court to destroy the models."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it is like a student copying the class topper's homework, and the teacher asking to shred the notes."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For a company like ours, it could be a nudge to ask where an AI tool's training data comes from. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Remember: this suit asks a court to destroy the models."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Try this today: get organized for tax time with AI."
+   },
+   {
+    "speaker": "Raj",
+    "text": "I always leave this to the last minute. Where do I start?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Download a year of bank and card transactions as CSV files, the spreadsheet kind. Have AI sort them into tax categories. Then check your tax forms against them."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So: download, sort, check. And stay careful. Remove ID numbers first, and verify the totals against your statements."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Finish by asking for a one-page checklist for your tax preparer. A little effort now, less panic later."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Rapid fire. Anthropic added a rule barring Claude from being used to find new or better ways to break widely used encryption. It follows Anthropic and OpenAI saying their models found weaknesses in some encryption math, with no immediate public threat. One researcher calls the ban largely symbolic."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Canva launched Cora, which turns chats into editable websites, videos or campaigns, in the US, UK, Canada, Australia and New Zealand."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Meta's smallest model, Muse Ember 1.1, scored 41 on the Artificial Analysis index, ahead of Claude Haiku 5.5."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And Stripe launched Vault, so agent developers can manage checkout, routing, disputes and refunds without handling raw card data."
+   },
+   {
+    "speaker": "Mei",
+    "text": "So, back to where we started: Microsoft wants a government brake on risky AI by mid-2027."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Easy to remember lah: brake first, then drive. The full digest with links is in the newsletter."
+   },
+   {
+    "speaker": "Mei",
+    "text": "That is AI Kopi Daily. Finish your kopi, see you tomorrow."
+   }
+  ]
+ },
+ {
   "date": "2026-12-09",
   "title": "Portable AI context, DoorDash breach, Meta keychain",
   "pretty": "Wed 9 Dec 2026",
