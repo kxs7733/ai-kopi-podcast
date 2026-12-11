@@ -8,6 +8,13 @@
 <itunes:image href="https://kxs7733.github.io/ai-kopi-podcast/cover.jpg"/><image><url>https://kxs7733.github.io/ai-kopi-podcast/cover.jpg</url><title>AI Kopi Daily</title>
 <link>https://kxs7733.github.io/ai-kopi-podcast/</link></image>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Google&#x27;s Gemini minis and the AI worry gap</title>
+<description>Google opened its Gemini work agent to companies worldwide, adding &#x27;minis&#x27; coworker agents that can run on Claude or OpenAI models. Anthropic launched Explore, a page to browse and remix tools colleagues built with Claude; OpenAI published ChatGPT water and power estimates. A Pew poll shows US worry about AI rising, while Sen. Hawley proposed a one-year pause on new AI data centers.</description>
+<link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-11.html</link><guid isPermaLink="false">ai-kopi-2026-12-11</guid>
+<pubDate>Fri, 11 Dec 2026 08:00:00 +0800</pubDate>
+<enclosure url="https://kxs7733.github.io/ai-kopi-podcast/audio/2026-12-11.mp3" length="2464902" type="audio/mpeg"/>
+<itunes:duration>308</itunes:duration><itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit></item>
 <item><title>Microsoft&#x27;s AI brake, Nano Banana 3, NYT v Grok</title>
 <description>Google launched Nano Banana 3, an image model that edits single objects, splits images into layers and makes transparent backgrounds. Microsoft urged Congress to pass AI safety law by mid-2027, including government power to halt risky models. The New York Times sued SpaceX&#x27;s AI unit, alleging Grok was trained on its articles, possibly via OpenAI&#x27;s models.</description>
 <link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-10.html</link><guid isPermaLink="false">ai-kopi-2026-12-10</guid>

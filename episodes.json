@@ -1,5 +1,205 @@
 [
  {
+  "date": "2026-12-11",
+  "title": "Google's Gemini minis and the AI worry gap",
+  "pretty": "Fri 11 Dec 2026",
+  "minutes": "5 min",
+  "seconds": 308,
+  "bytes": 2464902,
+  "points": [
+   "Google opened its Gemini work agent to companies worldwide, adding 'minis' coworker agents that can run on Claude or OpenAI models.",
+   "Anthropic launched Explore, a page to browse and remix tools colleagues built with Claude; OpenAI published ChatGPT water and power estimates.",
+   "A Pew poll shows US worry about AI rising, while Sen. Hawley proposed a one-year pause on new AI data centers."
+  ],
+  "rfc822": "Fri, 11 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "Google just opened its Gemini work agent to companies worldwide, and it can run on rival models too."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Rival models? That's like a kopi stall selling the shop next door's teh."
+   },
+   {
+    "speaker": "Mei",
+    "text": "This is AI Kopi Daily, Friday 11 December 2026."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things today. Google opened its Gemini work agent to companies worldwide, adding minis, coworker agents that can run on Claude or OpenAI models."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Anthropic launched Explore, a page to browse and remix tools colleagues built with Claude. OpenAI also published ChatGPT water and power estimates."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And a Pew poll shows US worry about AI rising, while Senator Hawley proposed a one-year pause on new AI data centers."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story one. Google is rolling out its Gemini agent to companies globally. It is built into Gmail, Docs and other Workspace apps."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And the minis? What are those?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Minis are specialised coworker agents. In preview, they can even get their own email address."
+   },
+   {
+    "speaker": "Raj",
+    "text": "An email address for an AI? So you could email it work like a colleague?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "That's one way to picture it. It's a preview, so we'll see how teams use it."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Who decides which model powers them?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Admins can pick Anthropic models, and OpenAI options are due next week."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So a mini is like a new hire with a name card and an inbox. And you choose which agency supplied them."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For a company like Shopee, routine office tasks could get handed to these coworkers. It's worth watching how teams choose the model behind them."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So the one thing to remember: the agent is going global, and the model underneath is your choice."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story two. Anthropic launched Explore, a Claude page for finding and remixing tools others have built. Think task trackers and dashboards."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So colleagues build little tools, and everyone else can borrow and tweak them?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Exactly. Team and Enterprise companies get an internal version. Ultra subscribers can claim a profile. Superhuman reports it is not available in the EU or UK."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Why would someone in marketing or ops care?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Someone on your team may have already built the dashboard you need. At a company like Shopee, that could save people starting from scratch. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like a potluck, lah. Before you cook something new, check what's already on the table."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story three. Worry about AI is growing. A Pew poll found 72% of US adults say AI is advancing too quickly. That is up from 63% in February."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And politicians are reacting?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Senator Josh Hawley introduced a bill to pause new AI data center construction for a year, citing utility bills."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Meanwhile OpenAI published its own numbers, right?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Yes. It estimates a typical ChatGPT query uses about 0.002 millilitres of data center water and 0.33 watt-hours of electricity. That is roughly 15 seconds of TV."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Sounds tiny. What's the catch?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "AI Secret notes averages are far higher, at 0.97 millilitres of water. The study also covers one month, about a quarter of capacity, and excludes training."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it's a hawker saying his portions are small, but only counting one lunch hour."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Either way, public pressure on AI's footprint could shape what people ask of AI tools. Worth watching."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Try this today. Give your AI a practice round before the real task. The Neuron suggests starting with two or three past examples."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Then what?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Have it attempt one of them. Then write a checklist of corrections. Then do the real task."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like training a new hire on last month's reports first. How do I know it worked?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Count your edits. Fewer edits on the final item suggests it worked."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Is there any proof?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "The idea comes from Epoch AI. It had models play a complex board game after eight unscored practice rounds. Gemini 4 Carbon rose from 11.2 to 18.4 objectives on average."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Does every model improve?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "No. Only three models learned substantially, and a couple scored worse."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Rapid fire. Broadcom's AI chip revenue rose 245% to $22.3 billion, with total sales near $35.4 billion."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Nvidia cut Jensen Huang's pay to $1 through fiscal 2028, with no bonus or new equity, and gave no reason."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Midjourney V9 previews images as you type, and adds a thinking mode, 4K upscaler and an image editing model."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And Alibaba put DingTalk, Qwen Office, Qoder and Lingyang into one Enterprise AI unit."
+   },
+   {
+    "speaker": "Mei",
+    "text": "So back to where we started: Google's work agent is now global, and the model underneath is your choice."
+   },
+   {
+    "speaker": "Raj",
+    "text": "The full digest with links is in the newsletter. This was AI Kopi Daily. See you next time!"
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "title": "Microsoft's AI brake, Nano Banana 3, NYT v Grok",
   "pretty": "Thu 10 Dec 2026",
