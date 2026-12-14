@@ -1,5 +1,177 @@
 [
  {
+  "date": "2026-12-14",
+  "title": "Amodei on TIME's Cover, and Duet Goes First",
+  "pretty": "Mon 14 Dec 2026",
+  "minutes": "5 min",
+  "seconds": 290,
+  "bytes": 2326558,
+  "points": [
+   "TIME named Anthropic CEO Dario Amodei Person of the Year; Anthropic also opened its Claude Duet agent to paid plans in 150+ countries.",
+   "Amazon released Ergo, a 1.1-trillion-parameter open-weights coding model, as the NSA urged faster upgrades to post-quantum encryption.",
+   "SpaceX won approval for a $50 billion Arizona data center, while AI-linked attacks hit unemployment systems in at least 17 US states."
+  ],
+  "rfc822": "Mon, 14 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "TIME has named Anthropic's Dario Amodei its Person of the Year."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So the AI race now has a face on the magazine cover. Kopi first, then details."
+   },
+   {
+    "speaker": "Mei",
+    "text": "This is AI Kopi Daily, Monday 14 December 2026."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things in thirty seconds. One: TIME named Dario Amodei Person of the Year, and Anthropic opened its Claude Duet agent to paid plans in 150 plus countries."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Two: Amazon released Ergo, a 1.1-trillion-parameter open-weights coding model. Meanwhile, the NSA urged faster upgrades to post-quantum encryption."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three: SpaceX won approval for a $50 billion Arizona data center. And AI-linked attacks hit unemployment systems in at least 17 US states."
+   },
+   {
+    "speaker": "Mei",
+    "text": "First, the cover story. TIME chose Dario Amodei, Anthropic's chief executive, for 'leading an epoch-defining race'. The profile includes regretful early backers, and a Pentagon dispute over limits on Claude's military use."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So the argument was about limits. What did Amodei himself say?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "He said some tech chiefs misunderstand AI systems. And he told TIME things may 'get worse for a bit'."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Person of the Year, and he's warning of rough weather. It's like a captain announcing turbulence while collecting an award."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For a company like Shopee, it could mean an AI supplier's own rules on use become part of how we choose vendors. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "The one thing to remember: even the person leading the race is saying, buckle up."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Next, Anthropic opened Claude Duet to all paid plans in 150 plus countries. Duet is now out of research preview."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And Duet does what, exactly?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "It's a proactive agent. It watches your inbox and calendar, and starts tasks without being asked. Paid plans get iPhone, Android and Mac apps, plus web access."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So less chatbot, more kopitiam uncle who starts your usual order before you even reach the counter."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Ha, yes. One catch: the EU, UK and Switzerland are still excluded. And Superhuman says it is powered by Opus 5.5."
+   },
+   {
+    "speaker": "Raj",
+    "text": "What could that mean for people at Shopee?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "It could be a preview of inbox and calendar chores being handled by software. Worth watching how comfortable teams feel letting an agent act first."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Remember this: the assistant that waits for you to ask is becoming the assistant that goes first."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Third, a messier story. AI-linked attacks hit unemployment systems in at least 17 US states. Per an AP source, attacks since last Friday filed claims in dead people's names."
+   },
+   {
+    "speaker": "Raj",
+    "text": "That's grim. What else did they do?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "They changed claimants' email and bank details. At least seven states took their portals offline. Texas later confirmed a 'cyber incident'."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it's like someone quietly changing the address on your parcel, except it's your benefits payout."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Right. Any business with accounts and payouts could take it as a reminder. Changes to email and bank details may be worth an extra check."
+   },
+   {
+    "speaker": "Raj",
+    "text": "One thing to remember: when someone's email or bank details change, double-check before the money moves."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Now, try this today. Get a second AI opinion on an important question."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Okay, how?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Ask your usual AI. Paste the same question into a different one. Then paste the second answer back into the first, and ask where it disagrees."
+   },
+   {
+    "speaker": "Raj",
+    "text": "How long does that take?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "About two minutes. For anything important, also ask both to show sources, and check them yourself."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So when two AIs disagree, that's your cue to check."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Amazon's Ergo is free to download under a custom license that allows commercial use, and it ranks second among open-weight models on Artificial Analysis's Intelligence Index, behind Kimi K3.1 Pro."
+   },
+   {
+    "speaker": "Raj",
+    "text": "In Arizona, a planning commission approved SpaceX's planned 6-gigawatt campus 7-2 after a meeting of almost 10 hours, and residents booed."
+   },
+   {
+    "speaker": "Mei",
+    "text": "The NSA told operators of military and classified systems to speed up their move to new encryption standards."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And Meta's $299 Tamagotchi-like device, which gives access to its Muse agent, is now on sale in the US."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Back to where we started. Even the person on TIME's cover says things may get worse for a bit."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So the takeaway: the race is fast, so check twice. The full digest with links is in the newsletter."
+   },
+   {
+    "speaker": "Mei",
+    "text": "That's AI Kopi Daily. See you tomorrow."
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "title": "Google's Gemini minis and the AI worry gap",
   "pretty": "Fri 11 Dec 2026",
