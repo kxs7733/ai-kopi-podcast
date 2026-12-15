@@ -8,6 +8,13 @@
 <itunes:image href="https://kxs7733.github.io/ai-kopi-podcast/cover.jpg"/><image><url>https://kxs7733.github.io/ai-kopi-podcast/cover.jpg</url><title>AI Kopi Daily</title>
 <link>https://kxs7733.github.io/ai-kopi-podcast/</link></image>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Astra&#x27;s Big Day, Brain Decoding, Tiny Search</title>
+<description>OpenAI released GPT-6.3 Astra, which handles video and sound and can work up to a day, with triple ChatGPT usage. Meta unveiled brain-data AI models, including one that rebuilds rough clips of shows people watched from MRI scans. Databricks launched a small enterprise-search model, and OpenAI posted a claimed proof of the abc conjecture.</description>
+<link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-15.html</link><guid isPermaLink="false">ai-kopi-2026-12-15</guid>
+<pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
+<enclosure url="https://kxs7733.github.io/ai-kopi-podcast/audio/2026-12-15.mp3" length="2680780" type="audio/mpeg"/>
+<itunes:duration>335</itunes:duration><itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit></item>
 <item><title>Amodei on TIME&#x27;s Cover, and Duet Goes First</title>
 <description>TIME named Anthropic CEO Dario Amodei Person of the Year; Anthropic also opened its Claude Duet agent to paid plans in 150+ countries. Amazon released Ergo, a 1.1-trillion-parameter open-weights coding model, as the NSA urged faster upgrades to post-quantum encryption. SpaceX won approval for a $50 billion Arizona data center, while AI-linked attacks hit unemployment systems in at least 17 US states.</description>
 <link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-14.html</link><guid isPermaLink="false">ai-kopi-2026-12-14</guid>

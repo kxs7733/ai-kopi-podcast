@@ -1,5 +1,189 @@
 [
  {
+  "date": "2026-12-15",
+  "title": "Astra's Big Day, Brain Decoding, Tiny Search",
+  "pretty": "Tue 15 Dec 2026",
+  "minutes": "6 min",
+  "seconds": 335,
+  "bytes": 2680780,
+  "points": [
+   "OpenAI released GPT-6.3 Astra, which handles video and sound and can work up to a day, with triple ChatGPT usage.",
+   "Meta unveiled brain-data AI models, including one that rebuilds rough clips of shows people watched from MRI scans.",
+   "Databricks launched a small enterprise-search model, and OpenAI posted a claimed proof of the abc conjecture."
+  ],
+  "rfc822": "Tue, 15 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "OpenAI's new model, GPT-6.3 Astra, can work on one problem for up to 24 hours."
+   },
+   {
+    "speaker": "Raj",
+    "text": "A full day? My longest focus lasts until the kopi runs out."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Mei: This is AI Kopi Daily."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things today. One: OpenAI released GPT-6.3 Astra. It handles video and sound, can work up to a day, and gives ChatGPT users triple usage."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Two: Meta unveiled brain-data AI models, including one that rebuilds rough clips of shows people watched from MRI scans."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three: Databricks launched a small enterprise-search model, and OpenAI posted a claimed proof of the abc conjecture."
+   },
+   {
+    "speaker": "Mei",
+    "text": "First, Astra. OpenAI's new flagship takes in video and sound directly. Its persistent mode can stay on one problem for up to 24 hours."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Okay, but is it any good? Give me numbers."
+   },
+   {
+    "speaker": "Mei",
+    "text": "On Terminal-Bench 4.1 it scored 67.3 percent. Claude Fable 5.2 scored 65.8 percent. Astra cost $4.40 per task, versus $49.98. OpenAI also noted two safety regressions."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So cheaper and better. But I smell a catch."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Maybe. AI Secret says OpenAI kept list prices. But Artificial Analysis found a max-effort task costs $6.13, which is 53 percent more than on 6.2, largely from cache charges. TLDR says the developer prices are unchanged."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And the triple usage?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Mei: That is for ChatGPT subscribers. Customers using the API do not get it. Very long requests, above 272,000 tokens, are also repriced."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like a hawker stall with a cheap sign but extra charges for the chilli and the sauce. For a team at Shopee, it could be worth checking the real bill, not just the menu price."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Next, Meta. It introduced a Universal Brain Model, which reads several types of brain recordings. It also unveiled a decoder that rebuilds rough clips of shows people watched from MRI scans."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Reading minds on the MRT? Please no."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Relax, lah. Results are imperfect. The Rundown says it was trained on 13 years of recordings from 35,000+ people. Superhuman reports 100K+ hours from 526 studies."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So the numbers differ by outlet, but both are big. Brain recordings in, rough video clip out. Think blurry sketch, not photograph."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Good picture. For a company like Shopee, it could be worth watching how brain data gets handled as tools like this develop. It is early days, and the results are imperfect."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So the thing to remember: Meta can sketch what you watched from a scan, roughly."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Third, a quieter one. Databricks released Instructed-Retriever-2, a specialised small model for searching company data."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Small usually means weaker. Does it work?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "In its own tests, it beat Claude Haiku 5.5 and GPT-6 Luna at retrieval in about half the time. Paired with its parallel-search design, it matched larger models at much lower cost."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Retrieval means finding the right passage in a pile of documents, right? Like finding one invoice in a cabinet of thousands."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Exactly."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So a specialist librarian beats a clever generalist who wanders every aisle."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Nice. Those are Databricks' own tests, remember. But for teams digging through internal documents, such as product, ops or support, it could be worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Small, focused, cheaper. That is the pitch."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Try this today. Draft customer email replies with an AI fact sheet. Paste your website's prices, FAQ and three past replies into a chat. Ask it to produce a one-page fact sheet."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Then what?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Save it in a project. Tell the AI to use only the sheet, and to flag gaps as ASK ME."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So when it does not know, it asks me instead of guessing."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Yes. And check each draft before sending."
+   },
+   {
+    "speaker": "Raj",
+    "text": "One sheet, and every reply starts from the same facts. Worth it for anyone who answers customers all day."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Rapid fire. OpenAI posted an 82-page preprint claiming a proof of the abc conjecture, a number theory problem. The claims have not been independently verified in these issues."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Google Cloud found that 27 of 37 agent runs that passed their own tests failed an independent answer key."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Phonon Nano is an 8.4 MB speech-to-text model. It transcribes an hour of audio in 1.8 seconds on an M5 MacBook Pro."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And Anthropic had a Claude-powered tool run 490,074 interviews across 180 countries. The top request, from 32%, was safer development, from self-selected Claude users."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Back to the opener. Astra can work up to 24 hours on one problem."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And the one thing to remember: check the real bill, not just the sticker price."
+   },
+   {
+    "speaker": "Mei",
+    "text": "The full digest with links is in the newsletter."
+   },
+   {
+    "speaker": "Raj",
+    "text": "This was AI Kopi Daily. See you tomorrow."
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "title": "Amodei on TIME's Cover, and Duet Goes First",
   "pretty": "Mon 14 Dec 2026",
