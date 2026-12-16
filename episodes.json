@@ -1,5 +1,153 @@
 [
  {
+  "date": "2026-12-16",
+  "title": "Skydive, Gemini errands and AI-powered hackers",
+  "pretty": "Wed 16 Dec 2026",
+  "minutes": "4 min",
+  "seconds": 258,
+  "bytes": 2067845,
+  "points": [
+   "OpenAI launched Skydive, which lets ChatGPT see and operate a Mac live while you talk, but it uses up usage allowances quickly.",
+   "Google's new Gemini agent and Claude's phone widgets both went live, and DeepSeek released a cheap, free-to-download model update.",
+   "Reports say hackers using AI tools broke into about 80 US government systems, and firms are now judging AI on return on investment."
+  ],
+  "rfc822": "Wed, 16 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "OpenAI just launched Skydive, an AI that watches your Mac screen live and clicks and types as you talk."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So a very fast intern living inside my laptop. I need my kopi first."
+   },
+   {
+    "speaker": "Mei",
+    "text": "This is AI Kopi Daily, Wednesday 16 December 2026."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things today. First, OpenAI launched Skydive, which lets ChatGPT see and operate a Mac while you talk, but it uses up usage allowances quickly."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Second, Google's new Gemini agent and Claude's phone widgets both went live. DeepSeek also released a cheap, free-to-download model update."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Third, reports say hackers using AI tools broke into about 80 US government systems. And firms are now judging AI on return on investment."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story one. Skydive is a ChatGPT mode for Mac. It watches your screen live, then clicks and types as you speak. Newsletters cite speed gains of 10x to 17x."
+   },
+   {
+    "speaker": "Raj",
+    "text": "That sounds like marketing. Any real example?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "One test task fell from about 11 minutes to 2, at similar accuracy. So you talk, and the computer does the clicking. It is rolling out to Pro and Business Premium users."
+   },
+   {
+    "speaker": "Raj",
+    "text": "What's the catch?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Heavy use can drain a weekly allowance in five hours."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it is like a taxi with a fast meter. Great ride, but the fare adds up quickly. For a team like ours, it could mean repetitive screen chores get faster. Worth watching the cost before anyone relies on it."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story two. Google launched a Gemini agent that works across Gmail, Calendar and the web in one continuous thread. It flags urgent emails and schedule clashes."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it warns me. Does it actually do anything about it?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "It can call businesses, log in to sites and pay at checkout. It is free, and rolling out in the US, Canada, Australia and South Korea. The digest does not say about other countries."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Think of a personal assistant who never leaves your inbox and handles the errands too. For people at a company like Shopee, it could change what staff expect from everyday work tools. Worth watching."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story three is the hacking report. The Rundown reports two hackers using AI tools broke into about 80 US government agencies, including NASA and the Energy Department."
+   },
+   {
+    "speaker": "Raj",
+    "text": "How did they get in?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "By exploiting a newly disclosed Microsoft flaw. The Neuron cites security researchers who detected AI-led attacks on at least 80 government systems, using an open-source autonomous hacking tool."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it is like someone trying every door in the HDB block, very fast. For a company like Shopee, it could be a reminder to take newly disclosed flaws seriously."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And remember, these are reports from two newsletters, so the details may still shift. Worth watching."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Try this today. When an AI chat gets too long, ask the old chat for a handoff note. Cover goals, exact decisions, open questions and next steps."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Then paste it into a fresh chat?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Yes, and ask the new chat what it does not answer. Take those questions back to the old chat. Keep the original until the work ships."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like handing over to a colleague before going on leave. Simple habit, lah. Try it on your longest chat this morning."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Rapid fire. DeepSeek's V4.1 Flash is free to download, and its API costs as little as $0.60 per million output tokens, versus $20 for Claude Opus 5.5."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Section found 30% of executives worry about AI returns, up from 24%."
+   },
+   {
+    "speaker": "Raj",
+    "text": "OpenAI merged ChatGPT's Chat and Work into one conversation, with a slider for how hard the model thinks."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And Perplexity raised new funding at a $35 billion valuation, with substantial backing from Nvidia."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Back to where we started. AI can now operate your computer for you, but the speed comes with a bill and new risks."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Fast intern, fast meter. Watch the fare."
+   },
+   {
+    "speaker": "Mei",
+    "text": "The full digest with links is in the newsletter. This was AI Kopi Daily."
+   },
+   {
+    "speaker": "Raj",
+    "text": "See you tomorrow."
+   }
+  ]
+ },
+ {
   "date": "2026-12-15",
   "title": "Astra's Big Day, Brain Decoding, Tiny Search",
   "pretty": "Tue 15 Dec 2026",

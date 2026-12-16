@@ -8,6 +8,13 @@
 <itunes:image href="https://kxs7733.github.io/ai-kopi-podcast/cover.jpg"/><image><url>https://kxs7733.github.io/ai-kopi-podcast/cover.jpg</url><title>AI Kopi Daily</title>
 <link>https://kxs7733.github.io/ai-kopi-podcast/</link></image>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Skydive, Gemini errands and AI-powered hackers</title>
+<description>OpenAI launched Skydive, which lets ChatGPT see and operate a Mac live while you talk, but it uses up usage allowances quickly. Google&#x27;s new Gemini agent and Claude&#x27;s phone widgets both went live, and DeepSeek released a cheap, free-to-download model update. Reports say hackers using AI tools broke into about 80 US government systems, and firms are now judging AI on return on investment.</description>
+<link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-16.html</link><guid isPermaLink="false">ai-kopi-2026-12-16</guid>
+<pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
+<enclosure url="https://kxs7733.github.io/ai-kopi-podcast/audio/2026-12-16.mp3" length="2067845" type="audio/mpeg"/>
+<itunes:duration>258</itunes:duration><itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit></item>
 <item><title>Astra&#x27;s Big Day, Brain Decoding, Tiny Search</title>
 <description>OpenAI released GPT-6.3 Astra, which handles video and sound and can work up to a day, with triple ChatGPT usage. Meta unveiled brain-data AI models, including one that rebuilds rough clips of shows people watched from MRI scans. Databricks launched a small enterprise-search model, and OpenAI posted a claimed proof of the abc conjecture.</description>
 <link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-15.html</link><guid isPermaLink="false">ai-kopi-2026-12-15</guid>
