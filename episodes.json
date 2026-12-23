@@ -1,5 +1,201 @@
 [
  {
+  "date": "2026-12-23",
+  "title": "Claude's new models, GPT-Ada, and a boycott",
+  "pretty": "Wed 23 Dec 2026",
+  "minutes": "5 min",
+  "seconds": 310,
+  "bytes": 2487055,
+  "points": [
+   "Anthropic released Claude Opus 5.6 and Sonnet 5.6, with stronger coding, analysis and visual skills.",
+   "OpenAI's Voyager programme gives only selected partners access to its unreleased GPT-Ada model.",
+   "Anthropic faces a user backlash because Opus 5.6 restricts some research requests, including building new AI models."
+  ],
+  "rfc822": "Wed, 23 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "Anthropic launched two stronger Claude models, and users are already cancelling their plans."
+   },
+   {
+    "speaker": "Raj",
+    "text": "New models and a boycott together. Rough timing, no?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "We'll untangle it. This is AI Kopi Daily, Wednesday 23 December 2026."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things today. One: Anthropic released Claude Opus 5.6 and Sonnet 5.6, with stronger coding, analysis and visual skills."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Two: OpenAI's Voyager programme gives only selected partners access to its unreleased GPT-Ada model."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three: Anthropic faces a user backlash, because Opus 5.6 restricts some research requests, including building new AI models."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So: new models, a private club, and unhappy users. Let's go."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Let's start with Claude. Opus 5.6 and Sonnet 5.6 both improve coding, analysis and visual work, at unchanged prices. Sonnet 5.6 is now the free default."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Fine, but is it actually better, or just newer?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Opus 5.6 scored 65 on the Artificial Analysis Intelligence Index, a ranking built from several tests. GPT-6.3 Astra scored 61. Paid users also get up to double usage through January 3."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it's like a hawker stall improving the recipe and keeping the price. Same money, better bowl."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And the free default getting better could mean more colleagues at a company like Shopee try it for everyday analysis. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "One thing to remember: better models, same prices, and the free one improved too."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Next, OpenAI. Its new Voyager programme gives chosen companies and researchers access to GPT-Ada, a model that is not yet released."
+   },
+   {
+    "speaker": "Raj",
+    "text": "What would they use it for? And what does it cost?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Ambitious projects, such as chip design and robotics. On cost, Superhuman cites reports that access could cost nine figures. But AI Secret says a report of $100 million-plus early-access talks did not tie that price to Voyager."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Any results yet?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Two preprints, papers not yet peer reviewed, describe physicists using GPT-Ada on questions pursued for decades. OpenAI presents them as evidence it can contribute to theoretical research."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it's a private tasting menu. Invited guests only, and nobody has seen the bill."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For a company like Shopee, it could mean the most powerful tools reach a few big partners first. Worth watching who gets invited."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Remember this: GPT-Ada is invite-only, and the price is unclear."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Now the backlash. Opus 5.6 is live with the announced limits, and users are cancelling plans. Critics, including Mistral's CEO, have objected."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Limits on what, exactly?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Some research requests, including building new AI models. AI Secret reports the filter also catches much cryptography and number theory work."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And the market noticed?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "The Deep View says Anthropic shares fell 10% at Monday's open and closed down 4%. Users are calling it the declaude boycott."
+   },
+   {
+    "speaker": "Raj",
+    "text": "It's like an MRT line that's extra safe but skips half the stations. People find another route."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For teams at Shopee, it could be a reminder to check what a tool refuses before building a workflow around it."
+   },
+   {
+    "speaker": "Raj",
+    "text": "One thing to remember: the strict limits are upsetting users."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Try this today. Before you hand a task to an AI agent, which is AI that takes actions for you, write down three things."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Go on."
+   },
+   {
+    "speaker": "Mei",
+    "text": "The deliverable. The tools and files it may use. And when it must check with you."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Then we trust it and go for lunch?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Not yet. Also restrict its permissions, because instructions alone do not limit what it can do."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like telling a new hire not to touch the cash drawer, and also locking it. Got it."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Quick hits. Amazon now lets Instinct, a personal assistant app, suggest its products by asking Alexa. Shoppers still complete purchases on Amazon."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Singapore opened a new probe into allegations that Megaspeed was involved in diverting restricted NVIDIA chips to China."
+   },
+   {
+    "speaker": "Mei",
+    "text": "NVIDIA offers Nemotron Cascade-3, an open-weight model, meaning others can download and run it. It scored 75.7% on a benchmark for fixing real software problems."
+   },
+   {
+    "speaker": "Raj",
+    "text": "OpenAI released GPT-6.2 Cyber, its strongest model yet for finding software security flaws and fixing the underlying bugs."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Gartner found 35% of organisations are stuck at the AI pilot stage."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Earendil announced Pi Roam, an open-source system for teams to build, share and run AI agents, alongside a $25 million seed round."
+   },
+   {
+    "speaker": "Mei",
+    "text": "So, back to the top. Anthropic's new models are stronger, but their research limits are testing users' patience."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Better model, unhappy customers. That's the one line."
+   },
+   {
+    "speaker": "Mei",
+    "text": "The full digest with links is in the newsletter."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Thanks for listening, and see you tomorrow."
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "title": "Skydive, Gemini errands and AI-powered hackers",
   "pretty": "Wed 16 Dec 2026",
