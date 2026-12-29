@@ -8,6 +8,13 @@
 <itunes:image href="https://kxs7733.github.io/ai-kopi-podcast/cover.jpg"/><image><url>https://kxs7733.github.io/ai-kopi-podcast/cover.jpg</url><title>AI Kopi Daily</title>
 <link>https://kxs7733.github.io/ai-kopi-podcast/</link></image>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Chip bill becomes law, and a hidden scanner</title>
+<description>Trump will not sign a bill barring top Nvidia chips from China, but will not veto it, so it becomes law without his signature. Anthropic disabled a hidden Claude Desktop feature that could run 153 system checks on Windows PCs after developers uncovered it. Newsletters look back on 2026: AI-made math proofs, personal agents, coding agent teams and robotics funding.</description>
+<link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-29.html</link><guid isPermaLink="false">ai-kopi-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+<enclosure url="https://kxs7733.github.io/ai-kopi-podcast/audio/2026-12-29.mp3" length="2346411" type="audio/mpeg"/>
+<itunes:duration>293</itunes:duration><itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit></item>
 <item><title>Claude&#x27;s new models, GPT-Ada, and a boycott</title>
 <description>Anthropic released Claude Opus 5.6 and Sonnet 5.6, with stronger coding, analysis and visual skills. OpenAI&#x27;s Voyager programme gives only selected partners access to its unreleased GPT-Ada model. Anthropic faces a user backlash because Opus 5.6 restricts some research requests, including building new AI models.</description>
 <link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-23.html</link><guid isPermaLink="false">ai-kopi-2026-12-23</guid>

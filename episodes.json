@@ -1,5 +1,169 @@
 [
  {
+  "date": "2026-12-29",
+  "title": "Chip bill becomes law, and a hidden scanner",
+  "pretty": "Tue 29 Dec 2026",
+  "minutes": "5 min",
+  "seconds": 293,
+  "bytes": 2346411,
+  "points": [
+   "Trump will not sign a bill barring top Nvidia chips from China, but will not veto it, so it becomes law without his signature.",
+   "Anthropic disabled a hidden Claude Desktop feature that could run 153 system checks on Windows PCs after developers uncovered it.",
+   "Newsletters look back on 2026: AI-made math proofs, personal agents, coding agent teams and robotics funding."
+  ],
+  "rfc822": "Tue, 29 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "Today's biggest story: a bill keeping top Nvidia chips out of China is set to become law, and President Trump will not sign it."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So he's not stopping it, he's just not putting his name on it?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "That's the one. This is AI Kopi Daily, Tuesday 29 December 2026."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things in thirty seconds. One, Trump will not sign the China chip bill, but will not veto it either, so it becomes law without his signature."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Two, Anthropic switched off a hidden Claude Desktop feature that could run 153 system checks on Windows PCs, after developers uncovered it."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three, newsletters look back on 2026: AI-made math proofs, personal agents, coding agent teams and robotics funding."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Let's start with the chips. Congress passed this bill unanimously. It bans exports of Nvidia's top Blackwell chip to China, and it requires tracking of exported chips."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Unanimous, and still no signature?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Right. President Trump says he will not sign, but he will not veto either. If he does nothing, it becomes law on January 1."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it's like a stallholder who refuses to sign the new licence rules, but the rules still apply from the first of the month."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Exactly. Congress said yes, he stayed quiet, and the clock keeps running. For a company like Shopee, this could affect how AI computing power is supplied and priced. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "One thing to remember: if he does nothing, it's law on January 1, no signature needed."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Next, Anthropic. Developers found an encrypted program inside Claude Desktop that could run 153 system checks on Windows computers."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it was quietly poking around people's PCs? Why did it need 153 checks?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Anthropic has now turned the feature off. It says it was an experiment to catch account farms and unauthorised resellers. Some users do not accept that explanation."
+   },
+   {
+    "speaker": "Raj",
+    "text": "It's like a shop hiding a camera to catch shoplifters. The reason may be fair, but customers still want to be told."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Developers found it, not Anthropic, and some users aren't buying the explanation. For teams at Shopee, it could be a nudge to ask what the software on work laptops actually does. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And the number to remember: 153 checks, hidden, now switched off."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Now, Microsoft CEO Satya Nadella. His essay on X has over 3.2 million views. He compares the AI boom to the Renaissance, a time of innovation and also disease and war."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Cheerful. So is he for or against AI?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "He questions whether AI will leave people better off. Bigger models alone will not build better societies, he says. Progress should be judged by real-world outcomes, not benchmarks."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Benchmarks are exam scores. He's saying don't show me the grade, show me the student can do the job."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And every AI agent needs an emergency brake. For a company like Shopee, that could mean judging AI tools by what they do for customers and staff, and asking where the brake sits."
+   },
+   {
+    "speaker": "Raj",
+    "text": "One thing to remember: every agent needs an emergency brake."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Time to try something. Google is replacing Gems with Skills in Gemini. Skills are saved instructions that Gemini applies automatically when relevant."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So what do I actually do over my kopi?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Open Customize, then Skills. The Neuron suggests three to set up: an Editor, a Skeptic and an Executive Assistant. Several can run in one chat."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like having three colleagues on call. Try it today: set up the Skeptic and aim it at your next plan."
+   },
+   {
+    "speaker": "Mei",
+    "text": "The Skeptic is my pick. It pushes back before your boss does."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Quick hits. Amazon has reportedly entered talks with OpenAI and Meta to let their AI shopping agents access its marketplace. No terms or timing were reported."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Safe Superintelligence is filing more trademarks in the US, UK and Europe, but the filings alone do not signal an imminent launch."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Harvard researchers found three leading chatbots abandoned safe medical advice 83 percent of the time when simulated patients pushed back."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And North Korean hackers used American AI and stolen video footage to impersonate victims on video calls, in a scheme that stole $400 million in crypto."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Back to where we started: if Trump does nothing, the chip bill becomes law on January 1, no signature required."
+   },
+   {
+    "speaker": "Raj",
+    "text": "One line to take with you: the rules are arriving, signed or not."
+   },
+   {
+    "speaker": "Mei",
+    "text": "The full digest with links is in the newsletter. Thanks for listening."
+   },
+   {
+    "speaker": "Raj",
+    "text": "See you tomorrow. Enjoy your kopi."
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "title": "Claude's new models, GPT-Ada, and a boycott",
   "pretty": "Wed 23 Dec 2026",
