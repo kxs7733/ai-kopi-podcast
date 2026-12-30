@@ -1,5 +1,173 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "Build iPhone Apps From Your Phone",
+  "pretty": "Wed 30 Dec 2026",
+  "minutes": "5 min",
+  "seconds": 291,
+  "bytes": 2330310,
+  "points": [
+   "OpenAI's Codex Cloud now lets paid users build and preview iPhone and iPad apps from a phone, with no Xcode setup.",
+   "Backlash over Anthropic's hidden Claude Desktop check continues, with a developer-sentiment 'DeClaude' push and Anthropic saying the test reached under 10% of personal accounts.",
+   "Singapore charged Megaspeed over transferring servers with Nvidia chips; the FT reports OpenAI is trailing its Q4 revenue targets."
+  ],
+  "rfc822": "Wed, 30 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "Today's biggest story: you can now build and preview an iPhone app prototype from your phone, just by typing what you want."
+   },
+   {
+    "speaker": "Raj",
+    "text": "From the MRT? With no laptop and no setup?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "That's the idea. This is AI Kopi Daily, Wednesday, 30 December 2026."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things today. First, OpenAI's Codex Cloud now lets paid users build and preview iPhone and iPad apps from a phone."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Second, the backlash over Anthropic's hidden Claude Desktop check continues. Anthropic says the test reached under 10% of personal accounts."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Third, Singapore charged Megaspeed over transferring servers with Nvidia chips. Also, the Financial Times reports OpenAI is trailing its fourth-quarter revenue targets."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Let's start with Codex Cloud. OpenAI's tool can now create interactive iPhone and iPad app prototypes from text prompts. You get live previews on your phone or desktop."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Who gets it? And do I still need the developer setup?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "It's open to ChatGPT Plus, Pro and Business users. It needs no Xcode setup. But publishing a native app still requires Apple's Xcode."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it's like a cardboard model of a shopfront. You can walk around it, but you can't open for business yet."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Exactly. For a company like Shopee, product and marketing teams could show an app idea as something people can tap, not just a slide. Engineers could also react to a real prototype. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "One thing to remember: you can prototype now, but publishing still needs Apple's Xcode."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Next, the Claude Desktop device-check fallout. Anthropic says its hidden Umber Finch test ran December 15 to 27 on under 10% of personal accounts."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Hidden test? What was it looking for?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Anthropic says it aimed to catch account farms and resellers, and that the data is being deleted. Researchers say it ran 153 system queries and built a 136-field report."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like a mall checking for shoplifters, but quietly noting down details about shoppers."
+   },
+   {
+    "speaker": "Mei",
+    "text": "A developer 'DeClaude' backlash followed. Others say similar checks are common. So Anthropic gives its reason, and developers push back."
+   },
+   {
+    "speaker": "Raj",
+    "text": "For Shopee teams, it could be a reason to ask what our AI tools check on work devices."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Worth watching. So remember this: know what your AI tools are checking."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Now closer to home. Singapore has filed two charges against Megaspeed over the alleged fraudulent transfer of 576 servers containing Nvidia AI chips."
+   },
+   {
+    "speaker": "Raj",
+    "text": "How much are those chips worth?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Superhuman AI puts their value at $162 million. US authorities are reportedly still investigating the company over alleged chip smuggling."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like a parcel that allegedly ends up somewhere it shouldn't. Except these parcels are servers."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For companies like Shopee, it could mean more attention on where AI hardware goes and who handles it. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Remember: 576 servers, two charges, and it's all still alleged lah."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Try this today. Say bookings rose from 8 to 12, but the booking rate fell from 8% to 6%. Confusing, right?"
+   },
+   {
+    "speaker": "Raj",
+    "text": "Very. More bookings, but a worse rate? How do I untangle that?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "A short guide from The Rundown AI says to give your AI assistant both months' counts. Compare per 100 visits. Then ask it what the numbers cannot tell you."
+   },
+   {
+    "speaker": "Raj",
+    "text": "That last question is the one I'd keep. It shows you what to check next."
+   },
+   {
+    "speaker": "Mei",
+    "text": "You could try it with any two months of a rate you track at work."
+   },
+   {
+    "speaker": "Mei",
+    "text": "China's first national AI law has reached first reading. A draft would set tiered rules by AI type and liability for safety failures, but the full text is not public."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Google's Logan Kilpatrick says apps built in Codex, Claude Code and OpenCode may soon deploy free to AI Studio."
+   },
+   {
+    "speaker": "Mei",
+    "text": "The Financial Times also reports OpenAI burned $13.5 billion last quarter, and reportedly expects ads in its Free and Go tiers to cover the full cost of free subscriptions in 2027."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And South Korea's state chatbot is being repaired after it got wrong which is bigger, 9.11 or 9.9."
+   },
+   {
+    "speaker": "Mei",
+    "text": "So, back to where we started: you can now prototype an iPhone app from your phone, but publishing still needs Xcode."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And remember, what the numbers cannot tell you matters too. The full digest, with links, is in the newsletter."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Finish your kopi, and see you tomorrow. I'm Mei."
+   },
+   {
+    "speaker": "Raj",
+    "text": "I'm Raj. This was AI Kopi Daily."
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "title": "Chip bill becomes law, and a hidden scanner",
   "pretty": "Tue 29 Dec 2026",

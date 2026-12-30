@@ -8,6 +8,13 @@
 <itunes:image href="https://kxs7733.github.io/ai-kopi-podcast/cover.jpg"/><image><url>https://kxs7733.github.io/ai-kopi-podcast/cover.jpg</url><title>AI Kopi Daily</title>
 <link>https://kxs7733.github.io/ai-kopi-podcast/</link></image>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Build iPhone Apps From Your Phone</title>
+<description>OpenAI&#x27;s Codex Cloud now lets paid users build and preview iPhone and iPad apps from a phone, with no Xcode setup. Backlash over Anthropic&#x27;s hidden Claude Desktop check continues, with a developer-sentiment &#x27;DeClaude&#x27; push and Anthropic saying the test reached under 10% of personal accounts. Singapore charged Megaspeed over transferring servers with Nvidia chips; the FT reports OpenAI is trailing its Q4 revenue targets.</description>
+<link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-30.html</link><guid isPermaLink="false">ai-kopi-2026-12-30</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
+<enclosure url="https://kxs7733.github.io/ai-kopi-podcast/audio/2026-12-30.mp3" length="2330310" type="audio/mpeg"/>
+<itunes:duration>291</itunes:duration><itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit></item>
 <item><title>Chip bill becomes law, and a hidden scanner</title>
 <description>Trump will not sign a bill barring top Nvidia chips from China, but will not veto it, so it becomes law without his signature. Anthropic disabled a hidden Claude Desktop feature that could run 153 system checks on Windows PCs after developers uncovered it. Newsletters look back on 2026: AI-made math proofs, personal agents, coding agent teams and robotics funding.</description>
 <link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-29.html</link><guid isPermaLink="false">ai-kopi-2026-12-29</guid>
