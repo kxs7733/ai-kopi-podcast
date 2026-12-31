@@ -1,5 +1,169 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "Gemini 4 code theft, CEO hearing, Wang apology",
+  "pretty": "Thu 31 Dec 2026",
+  "minutes": "5 min",
+  "seconds": 286,
+  "bytes": 2287482,
+  "points": [
+   "Google says a hacker stole code for two Gemini 4 models from a test system; it has not said whether model weights were taken.",
+   "Five top tech CEOs will testify before a House committee on AI on Feb. 9.",
+   "Meta's AI chief Alexandr Wang apologised after leaked remarks said AI could replace founders and hollow out society."
+  ],
+  "rfc822": "Thu, 31 Dec 2026 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "Google says a hacker got into a test system and copied code for two Gemini 4 models."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So someone walked into the kitchen. Did they take the recipe too?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Nobody knows yet. This is AI Kopi Daily."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things today. One: Google says a hacker stole code for two Gemini 4 models from a test system. It has not said whether model weights were taken."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Two: five top tech CEOs will testify before a House committee on AI on February 9. Three: Meta's AI chief Alexandr Wang apologised after leaked remarks said AI could replace founders and hollow out society."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story one. Google says an attacker used an employee credential flaw to enter a cloud testing environment on December 24 to 25. They copied code for Gemini 4 Hydrogen and Carbon. Alphabet called it \"material\" in a Securities and Exchange Commission filing."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Code is one thing. What are weights?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Weights are the trained core of the model. Google has not said whether they were taken. Five newsletters covered this, so it is the big one today."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So they may have the floor plan, but maybe not the secret chilli sauce. We just don't know."
+   },
+   {
+    "speaker": "Mei",
+    "text": "For a company like Shopee, this could be a prompt to ask how well test systems are guarded. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "One thing to remember: it started with one employee credential flaw. Small doors matter."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story two. Elon Musk, Sam Altman, Mark Zuckerberg, Dario Amodei and Sundar Pichai have agreed to testify on February 9 before the House Energy and Commerce Committee."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Testify about what?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "They will be asked how Congress should regulate AI. It is one of the first hearings of the new Democratic-led Congress."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Five big bosses, one big question. Like every stall owner called into one meeting about the new rules. Is anything decided?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "No. It is a hearing, so they will be answering questions. For a company like Shopee, the outcome could shape which AI tools and rules teams end up working with. Worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Remember: February 9, five CEOs, one question on regulation."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Story three. The New York Times reported that Meta's AI chief Alexandr Wang told startup founders at a private event that AI could replace them and hollow out society."
+   },
+   {
+    "speaker": "Raj",
+    "text": "That's a heavy thing to say at a private event. Then came the apology?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Yes. Wang said the quotes were taken out of context from a deliberately provocative discussion. Another attendee said he was being sarcastic and had privately backed regulation."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So the story is really about context. A kopitiam chat that ended up in the newspaper. And the sarcasm claim?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "That comes from another attendee, so treat it as one side. For people at Shopee, it could be a reminder that how leaders talk about AI and jobs may shape how staff and partners feel."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Remember: Wang apologised, and says the quotes lacked context."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Now, try this. It is year-end, so turn your work notes into a self-review. It takes four steps."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Okay, what are the steps?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "First, have AI sort your notes into your work, team actions and results. Second, it drafts a short review using only those notes."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Third, it checks each claim against the notes. Fourth, it trims everything to four sentences. Using only your notes means it should not make up achievements for you."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Then verify the dates and counts before you submit."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So AI tidies up, but you still sign your name on it. Easy to try today, lah."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Rapid fire. Microsoft AI chief Mustafa Suleyman published 15 predictions for 2027. He says the industry will need to act in ways that feel unnatural, putting safety first."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Ant Group's RobbyAnt raised $840 million in a Series A round. It will fund AI models for robots and their commercial use."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Shanghai aims to have 20,000 AI robots working in real-world settings by 2028."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And Meta released Stem Fission, an open-source model that splits a song into vocals, drums, bass and other instruments."
+   },
+   {
+    "speaker": "Mei",
+    "text": "So, back to where we began. Google says a hacker copied Gemini 4 code from a test system, and we still don't know if the weights were taken."
+   },
+   {
+    "speaker": "Raj",
+    "text": "The one-liner: the break-in began with an employee credential flaw, so mind the small doors."
+   },
+   {
+    "speaker": "Mei",
+    "text": "The full digest, with links, is in the newsletter."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Thanks for listening. See you tomorrow, and happy new year."
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "title": "Build iPhone Apps From Your Phone",
   "pretty": "Wed 30 Dec 2026",
