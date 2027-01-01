@@ -1,5 +1,201 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "Grok 5 beta, Claude claims, and a 100-example test",
+  "pretty": "Fri 1 Jan 2027",
+  "minutes": "5 min",
+  "seconds": 318,
+  "bytes": 2550590,
+  "points": [
+   "SpaceXSI opened a limited Grok 5 beta, with outside benchmarks showing a large jump over Grok 4.7.",
+   "Elon Musk disputes a New York Times report that SpaceX used Anthropic's Claude to help train Grok.",
+   "Anthropic faces new tracking and data-retention complaints, while saying security is now its top priority."
+  ],
+  "rfc822": "Fri, 01 Jan 2027 08:00:00 +0800",
+  "transcript": [
+   {
+    "speaker": "Mei",
+    "text": "Grok 5 has opened in limited beta, and a newspaper report says SpaceX used Anthropic's Claude to help train Grok."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So the student may have peeked at a rival's homework. Musk disputes that, though."
+   },
+   {
+    "speaker": "Mei",
+    "text": "This is AI Kopi Daily."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Three things today. SpaceXSI opened a limited Grok 5 beta, with outside benchmarks showing a large jump over Grok 4.7."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Elon Musk disputes a New York Times report that SpaceX used Anthropic's Claude to help train Grok."
+   },
+   {
+    "speaker": "Mei",
+    "text": "And Anthropic faces new tracking and data-retention complaints, while saying security is now its top priority."
+   },
+   {
+    "speaker": "Mei",
+    "text": "First, Grok 5. SpaceXSI has opened an early beta, by request only. Testing firm Artificial Analysis scores it 25 points above Grok 4.7."
+   },
+   {
+    "speaker": "Raj",
+    "text": "25 points sounds huge. Is it the best model now?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Not quite. It is level with Gemini 4 Neon, but behind the flagship models from Anthropic and OpenAI. SpaceXSI says it beats all rivals on some internal SpaceX and Tesla tests."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So one stall wins its own taste test, but the outside judge ranks it level with one and behind two others."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Fair. For a team at a company like Shopee, it could mean one more model worth watching."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And who can use it today?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Only those who request early access. It is a limited beta."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Remember this: big jump, but not number one."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Next, the dispute. The New York Times reports SpaceX engineers spent over a year using Claude to improve Grok."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Using it how?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "A practice called distillation. That means training one model on another's answers."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like learning to cook by tasting a rival's dishes again and again, then learning from them. Fair game or not?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Musk says the amount was \"microscopic\" and that he cut off access himself. But accounts differ. Superhuman reports Anthropic suspended it."
+   },
+   {
+    "speaker": "Raj",
+    "text": "A year of use versus microscopic. So who is right?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Not settled. Musk and the report disagree, and even the accounts of what happened differ. For a company like Shopee, it could be a reminder to ask who supplies your AI tools, and how they are used."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Third, Anthropic. Users report Claude's apps send device details to Sift, an outside fraud-detection firm."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Including our chats?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Unclear. One user found chat titles included. Another check found none."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So it depends who you ask. And storage?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Anthropic reportedly ended broad zero-data-retention for Opus 5.6. That means not storing customer data. Customers now need an exception, or 30-day logging of prompts and outputs."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Meanwhile Anthropic says security is its top priority for January. It has been moving some of its strongest technical staff to security, even if that slows model development."
+   },
+   {
+    "speaker": "Mei",
+    "text": "It also broadly supports laws linking AI research computing power to security milestones. For teams like ours, it could mean checking retention settings before putting customer information into any AI tool."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Like asking whether the kopi shop keeps your order history. Security first, but details still murky."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Now, try this. Before trusting AI with a big job, test it on examples you have already checked."
+   },
+   {
+    "speaker": "Raj",
+    "text": "How many examples?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "100. Include tricky ones, and write down the correct answers yourself."
+   },
+   {
+    "speaker": "Raj",
+    "text": "Then run the models on the same set and compare results in a spreadsheet?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "Yes. It is called an eval. It shows whether prompt changes help, without rereading everything."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And if the AI gets some wrong?"
+   },
+   {
+    "speaker": "Mei",
+    "text": "That is the point. Change your prompt, run the same set again, and see if it helps."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Start with your own work today. Pick one task you repeat, gather 100 examples, and record the right answers in a spreadsheet. You know the right answers before the AI does."
+   },
+   {
+    "speaker": "Raj",
+    "text": "So before the AI does the big job, I check 100 first lah."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Rapid fire. From 1 January in California, companies with over US$500M revenue must offer human alternatives to AI customer-service chatbots, with fines up to US$10,000."
+   },
+   {
+    "speaker": "Raj",
+    "text": "OpenAI confirmed a bug sent code-change data despite analytics being switched off. It disabled the feature and is deleting the stored data."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Alibaba launched Qwen-Image-3.5, which combines up to 10 reference pictures in one request. It says untouched areas stay consistent across more than 100 edits, which could matter for product visuals."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And Google expects to roughly match Nvidia's AI chip production volume in 2027, though that does not measure total computing power."
+   },
+   {
+    "speaker": "Mei",
+    "text": "Today's takeaway: Grok 5 is a big jump, but the fight over who learned from whom is not settled."
+   },
+   {
+    "speaker": "Raj",
+    "text": "And before you trust any AI with a big job, test it on 100 examples you have already checked."
+   },
+   {
+    "speaker": "Mei",
+    "text": "The full digest with links is in the newsletter. This was AI Kopi Daily. See you next time."
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "title": "Gemini 4 code theft, CEO hearing, Wang apology",
   "pretty": "Thu 31 Dec 2026",

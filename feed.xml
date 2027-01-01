@@ -8,6 +8,13 @@
 <itunes:image href="https://kxs7733.github.io/ai-kopi-podcast/cover.jpg"/><image><url>https://kxs7733.github.io/ai-kopi-podcast/cover.jpg</url><title>AI Kopi Daily</title>
 <link>https://kxs7733.github.io/ai-kopi-podcast/</link></image>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Grok 5 beta, Claude claims, and a 100-example test</title>
+<description>SpaceXSI opened a limited Grok 5 beta, with outside benchmarks showing a large jump over Grok 4.7. Elon Musk disputes a New York Times report that SpaceX used Anthropic&#x27;s Claude to help train Grok. Anthropic faces new tracking and data-retention complaints, while saying security is now its top priority.</description>
+<link>https://kxs7733.github.io/ai-kopi-podcast/e/2027-01-01.html</link><guid isPermaLink="false">ai-kopi-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 08:00:00 +0800</pubDate>
+<enclosure url="https://kxs7733.github.io/ai-kopi-podcast/audio/2027-01-01.mp3" length="2550590" type="audio/mpeg"/>
+<itunes:duration>318</itunes:duration><itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit></item>
 <item><title>Gemini 4 code theft, CEO hearing, Wang apology</title>
 <description>Google says a hacker stole code for two Gemini 4 models from a test system; it has not said whether model weights were taken. Five top tech CEOs will testify before a House committee on AI on Feb. 9. Meta&#x27;s AI chief Alexandr Wang apologised after leaked remarks said AI could replace founders and hollow out society.</description>
 <link>https://kxs7733.github.io/ai-kopi-podcast/e/2026-12-31.html</link><guid isPermaLink="false">ai-kopi-2026-12-31</guid>
